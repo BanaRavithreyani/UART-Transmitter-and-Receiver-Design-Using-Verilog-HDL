@@ -1,0 +1,30 @@
+# Vivado generated files and directories
+*.jou
+*.log
+*.str
+*.Xil/
+.Xil/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
+vivado_pid*.str
+vivado*.backup.log
+
+# Simulation outputs & temporary binaries
+*.vvp
+*.vcd
+*.out
+*.lxt
+*.ghw
+simv*
+csrc/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+.vscode/
